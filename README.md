@@ -1,6 +1,6 @@
 # EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## DATE:
+## DATE: 04/12/2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -25,25 +25,64 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+*   Creating base
+*  Change the part design into  hybrid
+*  Click create select the top view
+*  Draw a base horizontal line of length 22mm then draw the  outer line with respective measures
+*  Draw two circle of diameter 3mm at the top corner ,middle and bottom
+*  Draw a another circle of diameter 17mm in the bottom 
+*   Click finish sketch
+*  Extrude the base for 3mm and select the new component operation in extrude dialog box
+*  Hide the component 
+*   Creating gear
+*   Click automation in the above tab >select add-ins >click scripts and add ins
+*   A dialog box will open
+*   Click the super gear
+*   A another salon box will open give the module 1.125
+*    Give root fillet radius  as 0.10
+*    Gear thickness as 3mm and hole diameter as 3mm
+*     Finishing the gear part
+* <img width="935" height="456" alt="Screenshot 2026-11-30 131421" src="https://github.com/user-attachments/assets/c36e1a69-9a63-4271-a57e-a5ba501b9201" />
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+*  Select the gear and click the sketch
+*   Select the two point slot
+*    Draw it from the center of the gear to a distance of  31mm
+*    give the diameter as 8mm
+*    Draw a circle of diameter 3mm at the right point of the slot
+*    Click finish sketch
+*   Select the slot and extrude it for 3mm
+*   Create a copy of it by right click the component name and copy it then paste it and drag it
+*    Hide the components
+*     Creating the joint
+*    Select sketch ,click the top view
+*    Draw a line of length 31mm
+*    Draw a two circles of diameter 3mm and 7mm at the both end of the line
+*    Draw a line joining the two circles
+*    Distance between the two line is 1.5mm
+*   Mirror it to the opposite side
+*     Extrude the joint
+*   Click finish sketch
+*   Extrude it to 3mm and also select the new component
+*   Draw a slot of length 22mm
+*   And give the diameter as 10mm
+*   Draw a circle of diameter 3mm at the end points
+* Click finish sketch
+* Extrude it for 3mm and select new component operation
+*  Alignment of the components
+*   Click alignment ,select the join
+*   Select the centre point at the lower side of the gear and select the upper middle side circle select rotate motion
+*    Repeat the same for another gear
+* Again click join and select the joint component circle hole and select the bottom circle hole
+* Repeat the same process for another copy of joint
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+
+
+
 
 ## INPUT: 
 
@@ -63,6 +102,17 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
 ## OUTPUT:
+
+<img width="1200" height="695" alt="6 1 s" src="https://github.com/user-attachments/assets/8218daa0-ad0a-43fd-bdc8-b135ed6853b5" />
+<img width="1115" height="632" alt="6 1" src="https://github.com/user-attachments/assets/e9b3a16b-aa81-4613-9286-19fa3c24bee6" />
+
+
+
+<img width="712" height="635" alt="6 1 co" src="https://github.com/user-attachments/assets/305ffbc7-9d6d-4d3c-a294-459be7204a9f" />
+<img width="1210" height="661" alt="6 1 comp" src="https://github.com/user-attachments/assets/0924413f-6fe3-47d0-960a-2508b19470e0" />
+
+<img width="938" height="668" alt="Screenshot 2026-12-04 151759" src="https://github.com/user-attachments/assets/2f76dcdd-cd87-4d02-8640-0fc9406ac7fd" />
+<img width="1060" height="780" alt="Screenshot 2026-12-04 152239" src="https://github.com/user-attachments/assets/66ed19d5-0e83-4622-a2d8-7a9ebfd59db6" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
